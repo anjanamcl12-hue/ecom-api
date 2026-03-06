@@ -1,0 +1,240 @@
+{
+  "products": [
+    {
+      "id": "1",
+      "name": "Premium Dog Dry Food",
+      "price": "699",
+      "category": "dog",
+      "image": "https://pyxis.nymag.com/v1/imgs/f55/980/f57a2f1d6de4cbf768e5f97fb39f69caa7-dog-food-106-final.1x.rsocial.w1200.jpg",
+      "description": "High-quality nutritious dry food for adult dogs with essential vitamins and minerals.",
+      "brand": "Drools",
+      "rating": 4.5,
+      "features": [
+        "Rich in protein",
+        "Supports digestion",
+        "Healthy coat"
+      ]
+    },
+    {
+      "id": "2",
+      "name": "Cat Dry Food",
+      "price": 399,
+      "category": "cat",
+      "image": "https://theidealcat.com/wp-content/uploads/2021/12/wholehearted-cat-food-review.jpg",
+      "description": "Balanced dry food specially made for adult cats with tasty chicken flavor.",
+      "brand": "Whiskas",
+      "rating": 4.3,
+      "features": [
+        "Strong immunity",
+        "Healthy eyesight",
+        "Crunchy texture"
+      ]
+    },
+    {
+      "id": "3",
+      "name": "Dog Collar",
+      "price": 199,
+      "category": "dog",
+      "image": "https://i.ebayimg.com/images/g/RvIAAOSwv~1aOyDG/s-l1600.webp",
+      "description": "Durable adjustable collar suitable for small and medium dogs.",
+      "brand": "PetStyle",
+      "rating": 4.2,
+      "features": [
+        "Adjustable size",
+        "Soft material",
+        "Strong buckle"
+      ]
+    },
+    {
+      "id": "4",
+      "name": "Cat Bed",
+      "price": 699,
+      "category": "cat",
+      "image": "https://m.media-amazon.com/images/I/71yXMw+cdoL._AC_.jpg",
+      "description": "Comfortable soft bed designed to keep cats warm and relaxed.",
+      "brand": "CozyPets",
+      "rating": 4.6,
+      "features": [
+        "Soft cushion",
+        "Washable cover",
+        "Anti-slip base"
+      ]
+    },
+    {
+      "id": "5",
+      "name": "Dog Biscuit Treats",
+      "price": 149,
+      "category": "dog",
+      "image": "https://5.imimg.com/data5/SELLER/Default/2024/1/375157950/FB/EX/FG/103386668/puppy-dog-biscuits-500x500.jpg",
+      "description": "Tasty crunchy biscuits that reward and support dog dental health.",
+      "brand": "PetYum",
+      "rating": 4.1,
+      "features": [
+        "Dental care",
+        "Nutritious snack",
+        "Loved by dogs"
+      ]
+    },
+    {
+      "id": "7",
+      "name": "Dog Leash",
+      "price": 249,
+      "category": "dog",
+      "image": "https://petindiaonline3.s3.ap-south-1.amazonaws.com/upload_product/traninglead1.jpg",
+      "description": "Strong training leash providing control and comfort during walks.",
+      "brand": "PetGear",
+      "rating": 4.2,
+      "features": [
+        "Durable rope",
+        "Comfort grip",
+        "Secure hook"
+      ]
+    },
+    {
+      "id": "8",
+      "name": "Dog Shampoo – Anti Tick",
+      "price": 299,
+      "category": "grooming",
+      "image": "https://assets.norwex.com/catalog_service/system/images/style/ipad_large_1x/0bebd501662a2c1ff952b1ac2e1eeef2d0db67f2.jpg?1720648158",
+      "description": "Medicated shampoo that removes ticks and keeps dog fur clean.",
+      "brand": "VetCare",
+      "rating": 4.3,
+      "features": [
+        "Tick protection",
+        "Gentle on skin",
+        "Fresh fragrance"
+      ]
+    },
+    {
+      "id": "10",
+      "name": "Dog Rubber Chew Toy",
+      "price": 149,
+      "category": "toy",
+      "image": "https://bunny-wp-pullzone-htpc131rqm.b-cdn.net/wp-content/uploads/2023/08/non-toxic-dog-toys-940x675.jpg",
+      "description": "Non-toxic chew toy that keeps dogs active and supports dental health.",
+      "brand": "PlayPet",
+      "rating": 4.4,
+      "features": [
+        "Safe rubber",
+        "Teeth cleaning",
+        "Long-lasting"
+      ]
+    },
+    {
+      "id": "11",
+      "name": "Cat Feather Teaser Toy",
+      "price": 129,
+      "category": "toy",
+      "image": "https://images-cdn.ubuy.co.in/633b575ef1587d557704f041-pawaboo-cat-feather-teaser-wand-toy-4.jpg",
+      "description": "Interactive feather wand toy that keeps cats playful and active.",
+      "brand": "MeowFun",
+      "rating": 4.6,
+      "features": [
+        "Interactive play",
+        "Lightweight",
+        "Durable stick"
+      ]
+    },
+    {
+      "id": "12",
+      "name": "Anti-Lice Spray for Dogs",
+      "price": 349,
+      "category": "grooming",
+      "image": "https://m.media-amazon.com/images/I/81PgmmIG-gL._UF350,350_QL80_.jpg",
+      "description": "Effective anti-lice spray ensuring hygiene and comfort for dogs.",
+      "brand": "VetShield",
+      "rating": 4.2,
+      "features": [
+        "Kills lice",
+        "Skin safe",
+        "Quick action"
+      ]
+    },
+    {
+      "id": "13",
+      "name": "Anti-Flea Spray for Cats",
+      "price": 329,
+      "category": "grooming",
+      "image": "https://jimmypetproducts.com/cdn/shop/files/nofleaandtickcat150gm_1024x1024.webp?v=1706942998",
+      "description": "Protective spray that removes fleas and keeps cats itch-free.",
+      "brand": "CatShield",
+      "rating": 4.3,
+      "features": [
+        "Flea protection",
+        "Non-irritating",
+        "Easy spray bottle"
+      ]
+    },
+    {
+      "id": "14",
+      "name": "Cat Shampoo – Gentle Care",
+      "price": 259,
+      "category": "grooming",
+      "image": "https://ektekglobal.com/cdn/shop/files/cat_and_kitten_shampoo_with_smooth_foam_1440x.jpg?v=1760699808",
+      "description": "Mild shampoo specially formulated for sensitive cat skin.",
+      "brand": "SoftPaws",
+      "rating": 4.5,
+      "features": [
+        "Tear-free formula",
+        "Soft shiny coat",
+        "Pleasant scent"
+      ]
+    },
+    {
+      "id": "fd02",
+      "name": "Dog Grooming Brush",
+      "price": "259",
+      "category": "Grooming",
+      "image": "https://media.kohlsimg.com/is/image/kohls/6983596_White?wid=805&hei=805&op_sharpen=1"
+    },
+    {
+      "id": "24bf",
+      "name": "Nail Clippers",
+      "price": "277",
+      "category": "Grooming",
+      "image": "https://usamerica.shop/wp-content/uploads/2022/02/Professional-Cat-Nail-Clippers-with-Light-and-Safety-Guard-Lighted-Claw-Trimmer-for-Cats.jpg"
+    },
+    {
+      "id": "3de3",
+      "name": "WormEze Dog and Cat Dewormer | PBS Health",
+      "price": "546",
+      "category": "All",
+      "image": "https://www.pbsanimalhealth.com/images/xl/15077.jpg?v=1"
+    },
+    {
+      "id": "b82e",
+      "name": "Canin Instinctive Adult Cat Food - Gravy",
+      "price": "336",
+      "category": "Cat",
+      "image": "https://cdn.netmeds.tech/v2/plain-cake-860195/netmed/wrkr/products/pictures/item/free/resize-w:400/9xOwDjOwS--royal_canin_instinctive_adult_cat_food_gravy_pack_of_12_x_85_gm_1s_666500_0_0.jpg"
+    }
+  ],
+  "users": [
+    {
+      "id": "999",
+      "email": "admin@gmail.com",
+      "password": "admin123",
+      "name": "Admin",
+      "role": "admin",
+      "blocked": false,
+      "cart": [],
+      "wishlist": []
+    },
+    {
+      "id": "1",
+      "email": "test@gmail.com",
+      "password": "123456",
+      "name": "Test User",
+      "cart": [],
+      "wishlist": []
+    },
+    {
+      "id": "41c2",
+      "email": "arjun@gmail.com",
+      "password": "7890",
+      "cart": [],
+      "wishlist": []
+    }
+  ],
+  "orders": []
+}
